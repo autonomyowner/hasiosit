@@ -23,7 +23,7 @@ const highlights = [
 ];
 
 export function AboutAlahsa() {
-  const { t, isRTL } = useLanguage();
+  const { t } = useLanguage();
 
   return (
     <section className="relative py-24 lg:py-32 bg-gradient-to-br from-sand-100 to-sand-200">
